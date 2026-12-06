@@ -1,0 +1,25 @@
+:root {
+  --primary-text: #1a1a1a;
+  --font-large: 44px;
+  --font-medium: 22px;
+  --font-small: 16px;
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+  --large-spacing: 1.7;
+  --large-corner: 32px;
+  --medium-corner: 28px;
+  --small-corner: 14px;
+  --very-small-corner: 10px;
+  --font-family-header: "Gelasio", serif;
+  --font-family-detail: "Inter", sans-serif;
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --font-large: 34px;
+    --font-medium: 18px;
+    --font-small: 16px;
+    --large-corner: 28px;
+    --medium-corner: 24px;
+  }
+}
