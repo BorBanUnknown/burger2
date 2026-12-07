@@ -12,60 +12,171 @@
     <title>Burger Menu</title>
   </head>
   <body>
+    <aside class="sidebar">
+      <span class="brand-dot"></span>
+      <img
+        src="assets/icons/more_vert_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+        alt=""
+      />
+    </aside>
+
     <header>
-      <p>Search</p>
+      <button class="search" aria-label="Search">
+        <img
+          src="assets/icons/search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+          alt=""
+        />
+      </button>
       <nav>
         <a href="">Home</a>
-        <a href="">Products</a>
+        <a class="active" href="">Products</a>
         <a href="">Recipes</a>
         <a href="">About</a>
       </nav>
-      <p>Log in | Sign up</p>
+      <div class="account">
+        <a class="login" href="">Log in</a>
+        <a class="signup" href="">Sign up</a>
+      </div>
     </header>
 
     <main>
-      <section id="products">
-        <h1>Classic Burger</h1>
-        <p>472 kcal</p>
-        <p>Fat: 26 g | Saturates: 10 g | Sugars: 18 g | Salt: 1 g</p>
-        <p>
-          The classic burger is an all-time BBQ favourite. Juicy beef patties
-          with crispy bacon, cheddar, onion, tomato and fresh lettuce, all
-          tucked into a toasted sesame bun.
-        </p>
-        <p>Price: $16</p>
-        <p>Quantity: 0</p>
+      <section id="products" class="featured-card">
+        <article class="featured-product">
+          <div class="featured-image">
+            <div class="card-dots"><span></span><span></span><span></span></div>
+            <p class="calories">472<br /><span>kcal</span></p>
+            <img src="assets/illustrations/classic.svg" alt="Classic burger" />
+          </div>
+
+          <div class="featured-details">
+            <h1>Classic Burger</h1>
+            <div class="nutrition">
+              <span>Fat - 26 g</span>
+              <span>Saturates - 10 g</span>
+              <span>Sugars - 18 g</span>
+              <span>Salt - 1 g</span>
+            </div>
+            <p class="description">
+              The classic burger is an all-time BBQ favourite. Juicy beef
+              patties with crispy bacon, cheddar, onion, tomato and fresh
+              lettuce, all tucked into a toasted sesame bun.
+            </p>
+            <div class="featured-bottom">
+              <div class="quantity">
+                <button aria-label="Decrease quantity">−</button>
+                <span>0</span>
+                <button aria-label="Increase quantity">+</button>
+              </div>
+              <strong class="price">$16</strong>
+              <button class="cart" aria-label="Add Classic Burger to cart">
+                <img
+                  src="assets/icons/shopping_cart_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                  alt=""
+                />
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </article>
       </section>
 
-      <section>
-        <h2>Other Burgers</h2>
+      <section class="burger-grid">
+        <h2 class="sr-only">Other Burgers</h2>
 
-        <article>
+        <article class="burger-card">
+          <div class="card-dots"><span></span><span></span><span></span></div>
+          <p class="calories">326<br /><span>kcal</span></p>
+          <img src="assets/illustrations/double.svg" alt="Double burger" />
           <h3>Double Burger</h3>
-          <p>326 kcal</p>
-          <p>Two beef patties, double cheddar, tomato and crisp lettuce.</p>
-          <p>Price: $18</p>
+          <p class="card-description">
+            Two beef patties, double cheddar, tomato and crisp lettuce.
+          </p>
+          <div class="card-actions">
+            <div class="quantity">
+              <button aria-label="Decrease quantity">−</button>
+              <span>0</span>
+              <button aria-label="Increase quantity">+</button>
+            </div>
+            <strong class="price">$18</strong>
+            <button class="icon-cart" aria-label="Add Double Burger to cart">
+              <img
+                src="assets/icons/shopping_cart_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                alt=""
+              />
+            </button>
+          </div>
         </article>
 
-        <article>
+        <article class="burger-card">
+          <div class="card-dots"><span></span><span></span><span></span></div>
+          <p class="calories">218<br /><span>kcal</span></p>
+          <img src="assets/illustrations/green.svg" alt="Green burger" />
           <h3>Green Burger</h3>
-          <p>218 kcal</p>
-          <p>Spinach bun, crispy chicken, fresh herbs and lemon mayo.</p>
-          <p>Price: $20</p>
+          <p class="card-description">
+            Spinach bun, crispy chicken, fresh herbs and lemon mayo.
+          </p>
+          <div class="card-actions">
+            <div class="quantity">
+              <button aria-label="Decrease quantity">−</button>
+              <span>0</span>
+              <button aria-label="Increase quantity">+</button>
+            </div>
+            <strong class="price">$20</strong>
+            <button class="icon-cart" aria-label="Add Green Burger to cart">
+              <img
+                src="assets/icons/shopping_cart_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                alt=""
+              />
+            </button>
+          </div>
         </article>
 
-        <article>
+        <article class="burger-card">
+          <div class="card-dots"><span></span><span></span><span></span></div>
+          <p class="calories">280<br /><span>kcal</span></p>
+          <img src="assets/illustrations/healthy.svg" alt="Taj chili burger" />
           <h3>Taj Chili Burger</h3>
-          <p>280 kcal</p>
-          <p>Beetroot bun, spicy beef, pickled onion and mango chili sauce.</p>
-          <p>Price: $22</p>
+          <p class="card-description">
+            Beetroot bun, spicy beef, pickled onion and mango chili sauce.
+          </p>
+          <div class="card-actions">
+            <div class="quantity">
+              <button aria-label="Decrease quantity">−</button>
+              <span>0</span>
+              <button aria-label="Increase quantity">+</button>
+            </div>
+            <strong class="price">$22</strong>
+            <button class="icon-cart" aria-label="Add Taj Chili Burger to cart">
+              <img
+                src="assets/icons/shopping_cart_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                alt=""
+              />
+            </button>
+          </div>
         </article>
 
-        <article>
+        <article class="burger-card">
+          <div class="card-dots"><span></span><span></span><span></span></div>
+          <p class="calories">312<br /><span>kcal</span></p>
+          <img src="assets/illustrations/classic.svg" alt="Healthy burger" />
           <h3>Healthy Burger</h3>
-          <p>312 kcal</p>
-          <p>Grilled chicken, avocado sauce, tomato and baby spinach.</p>
-          <p>Price: $14</p>
+          <p class="card-description">
+            Grilled chicken, avocado sauce, tomato and baby spinach.
+          </p>
+          <div class="card-actions">
+            <div class="quantity">
+              <button>-</button>
+              <span>0</span>
+              <button aria-label="Increase quantity">+</button>
+            </div>
+            <strong class="price">$14</strong>
+            <button class="icon-cart" aria-label="Add Healthy Burger to cart">
+              <img
+                src="assets/icons/shopping_cart_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                alt=""
+              />
+            </button>
+          </div>
         </article>
       </section>
     </main>

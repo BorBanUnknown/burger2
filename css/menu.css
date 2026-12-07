@@ -1,3 +1,194 @@
+body {
+  background: #f1f2f1;
+  color: var(--primary-text);
+  font-family: var(--font-family-detail);
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 64px;
+  background: #f4f4f4;
+  border-right: 1px solid #ededed;
+  z-index: 10;
+}
+
+.sidebar .brand-dot {
+  position: absolute;
+  top: 20px;
+  left: 21px;
+  width: 7px;
+  height: 7px;
+  background: #d03f23;
+  border-radius: 50%;
+}
+
+.sidebar img {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  width: 24px;
+  opacity: 0.9;
+}
+
 header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 64px;
+  height: 78px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 42px 0 32px;
+  z-index: 5;
   font-family: var(--font-family-header);
+}
+
+.search {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.search img {
+  width: 20px;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  margin-left: 16px;
+}
+
+header nav a {
+  position: relative;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+header nav a.active {
+  color: #008a38;
+}
+
+header nav a.active::before {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #008a38;
+  left: 50%;
+  top: -13px;
+}
+
+.account {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.account a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  border-radius: 12px;
+  padding: 0 26px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.login {
+  color: #fff;
+  background: #b83e24;
+  min-width: 86px;
+}
+
+.signup {
+  color: #b83e24;
+  background: #fff;
+  min-width: 86px;
+}
+
+main {
+  margin-left: 64px;
+  padding: 78px 28px 28px;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(420px, 1.06fr) minmax(400px, 0.94fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+
+  header {
+    left: 0;
+    height: 68px;
+    padding: 0 16px;
+  }
+
+  .search {
+    width: 34px;
+  }
+
+  header nav {
+    gap: 16px;
+    margin-left: 4px;
+  }
+
+  header nav a {
+    font-size: 12px;
+  }
+
+  header nav a:nth-child(3),
+  header nav a:nth-child(4) {
+    display: none;
+  }
+
+  .account a {
+    height: 38px;
+    min-width: 72px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 68px 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .signup {
+    display: none;
+  }
+
+  main {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
 }
